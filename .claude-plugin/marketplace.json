@@ -1,0 +1,14 @@
+{
+  "name": "annexe",
+  "owner": {
+    "name": "Jalimani"
+  },
+  "plugins": [
+    {
+      "name": "annexe",
+      "source": "./",
+      "description": "Annexe de développement isolée sur un serveur existant, pour une équipe qui code avec Claude."
+    }
+  ],
+  "description": "Annexe : un espace de développement isolé sur un serveur qui porte déjà une production, pour une équipe qui code avec Claude."
+}

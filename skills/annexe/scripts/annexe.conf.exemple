@@ -1,0 +1,20 @@
+# Configuration d'une annexe. Copier en annexe.conf a cote des scripts.
+NOM=atelier                 # 2 a 12 caracteres [a-z0-9-] : nom nspawn, interface ve-$NOM
+DISQUE=""                   # disque vierge dedie (ex. /dev/sdb) si l'hyperviseur est a vous ; sinon image sur /srv
+TAILLE_GO=50                # issue de inventaire.sh, jamais de l'espace libre seul
+RESEAU=10.77.0              # /30 dedie, verifie libre par inventaire.sh (.1 hote, .2 conteneur)
+PORT_SSH=2285               # port de l'hote redirige vers le SSH du conteneur
+MEM_HIGH=3G
+MEM_MAX=4G
+CPU_QUOTA=180%
+SERVICES_PRIORITAIRES="exim4 dovecot"   # recoivent CPUWeight/IOWeight=200
+DEBIAN=bookworm
+NODE_MAJEUR=22
+ADRESSE_PUBLIQUE=serveur.example.com    # ce que l'equipe tape pour se connecter
+CLIENT="Societe Exemple"
+CONTACT="votre interlocuteur habituel"
+NTFY_URL=""                 # optionnel : https://ntfy.example.com/sujet
+SEUIL_PREAVIS_MOIS=4
+GARDE_SAUVEGARDES=7
+PENTE_INITIALE=3            # Go/mois, donnee par inventaire.sh ; remplacee par la mesure apres 7 jours
+VERIFS_PROD=""              # URL de production a verifier pendant les epreuves, separees par des espaces
